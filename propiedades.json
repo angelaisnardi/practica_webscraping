@@ -1,0 +1,204 @@
+{
+    "ciudades": [
+        {
+            "nombre": "Parque Miramar",
+            "propiedades": [
+                {
+                    "precio": "U$S 745.000",
+                    "tamano": "287 m2",
+                    "habitaciones": "3",
+                    "link": "https://casasymas.com.uy/propiedad/207103-venta-de-casas-parque-miramar-marinas-de-carrasco"
+                }
+            ]
+        },
+        {
+            "nombre": "Altos de la Tahona",
+            "propiedades": [
+                {
+                    "precio": "U$S 600.000",
+                    "tamano": "1170 m2",
+                    "habitaciones": "4",
+                    "link": "https://casasymas.com.uy/propiedad/199357-casa-en-venta-de-4-dormitorios-en-altos-de-la-tahona-canelones"
+                }
+            ]
+        },
+        {
+            "nombre": "Playa Grande",
+            "propiedades": [
+                {
+                    "precio": "U$S 210.000",
+                    "tamano": "450 m2",
+                    "habitaciones": "2",
+                    "link": "https://casasymas.com.uy/propiedad/207766-chalet-de-tejas-2-dorm-playa-grande"
+                }
+            ]
+        },
+        {
+            "nombre": "El Chorro",
+            "propiedades": [
+                {
+                    "precio": "U$S 490.000",
+                    "tamano": "552 m2",
+                    "habitaciones": "3",
+                    "link": "https://casasymas.com.uy/propiedad/131575-casa-en-venta-de-3-dormitorios-en-el-chorro-maldonado"
+                }
+            ]
+        },
+        {
+            "nombre": "Prado",
+            "propiedades": [
+                {
+                    "precio": "U$S 165.000",
+                    "tamano": "200 m2",
+                    "habitaciones": "2",
+                    "link": "https://casasymas.com.uy/propiedad/213075-casa-de-dos-dormitorios-estrenar-en-el-prado"
+                }
+            ]
+        },
+        {
+            "nombre": "Carrasco",
+            "propiedades": [
+                {
+                    "precio": "U$S 489.000",
+                    "tamano": "140 m2",
+                    "habitaciones": "3",
+                    "link": "https://casasymas.com.uy/propiedad/206756-apartamento-en-venta-de-3-dormitorios-con-garage-en-carrasco-montevideo"
+                },
+                {
+                    "precio": "U$S 695.000",
+                    "tamano": "210 m2",
+                    "habitaciones": "4",
+                    "link": "https://casasymas.com.uy/propiedad/200968-casa-en-venta-de-4-dormitorios-en-carrasco-montevideo"
+                },
+                {
+                    "precio": "U$S 157.812",
+                    "tamano": "Consultar\r             Whatsapp\r             Llamar m2",
+                    "habitaciones": "1",
+                    "link": "https://casasymas.com.uy/propiedad/205312-green-concept-torre-parque-1-dorm"
+                }
+            ]
+        },
+        {
+            "nombre": "La Blanqueada",
+            "propiedades": [
+                {
+                    "precio": "U$S 295.000",
+                    "tamano": "187 m2",
+                    "habitaciones": "2",
+                    "link": "https://casasymas.com.uy/propiedad/205584-venta-gran-casa-2-dorm-apto-al-fondo-gge-y-parrilero"
+                }
+            ]
+        },
+        {
+            "nombre": "Cavas de la Tahona",
+            "propiedades": [
+                {
+                    "precio": "U$S 330.000",
+                    "tamano": "Consultar\r             Whatsapp\r             Llamar m2",
+                    "habitaciones": "0",
+                    "link": "https://casasymas.com.uy/propiedad/206981-terrenos-en-la-mejor-ubicacion-etapa-1-cavas-de-la-tahona"
+                }
+            ]
+        },
+        {
+            "nombre": "Parque Batlle",
+            "propiedades": [
+                {
+                    "precio": "U$S 155.000",
+                    "tamano": "65 m2",
+                    "habitaciones": "3",
+                    "link": "https://casasymas.com.uy/propiedad/210514-venta-apto-3-dorms-luminoso-prox-parque-batlle"
+                }
+            ]
+        },
+        {
+            "nombre": "Barrios Privados",
+            "propiedades": [
+                {
+                    "precio": "U$S 698.000",
+                    "tamano": "1351 m2",
+                    "habitaciones": "4",
+                    "link": "https://casasymas.com.uy/propiedad/103492-venta-casa-4-dormitorios-en-la-tahona-canelones"
+                }
+            ]
+        },
+        {
+            "nombre": "Pocitos",
+            "propiedades": [
+                {
+                    "precio": "U$S 158.000",
+                    "tamano": "39 m2",
+                    "habitaciones": "1",
+                    "link": "https://casasymas.com.uy/propiedad/211961-venta-pocitos-1-dormitorio"
+                },
+                {
+                    "precio": "U$S 209.896",
+                    "tamano": "Consultar\r             Whatsapp\r             Llamar m2",
+                    "habitaciones": "1",
+                    "link": "https://casasymas.com.uy/propiedad/205517-noir-vista"
+                },
+                {
+                    "precio": "U$S 650.000",
+                    "tamano": "229 m2",
+                    "habitaciones": "4",
+                    "link": "https://casasymas.com.uy/propiedad/207484-venta-apartamento-penthouse-duplex-gran-terraza-pocitos"
+                }
+            ]
+        },
+        {
+            "nombre": "Punta Carretas",
+            "propiedades": [
+                {
+                    "precio": "U$S 490.000",
+                    "tamano": "166 m2",
+                    "habitaciones": "4",
+                    "link": "https://casasymas.com.uy/propiedad/212020-amplio-y-moderno-apartamento-de-4-dormitorios-en-pocitos"
+                }
+            ]
+        },
+        {
+            "nombre": "Carrasco Norte",
+            "propiedades": [
+                {
+                    "precio": "U$S 490.000",
+                    "tamano": "2 m2",
+                    "habitaciones": "3",
+                    "link": "https://casasymas.com.uy/propiedad/138076-apartamento-en-venta-de-3-dormitorios-en-carrasco-norte-montevideo"
+                }
+            ]
+        },
+        {
+            "nombre": "Malv\u00edn",
+            "propiedades": [
+                {
+                    "precio": "U$S 270.000",
+                    "tamano": "130 m2",
+                    "habitaciones": "3",
+                    "link": "https://casasymas.com.uy/propiedad/201675-apartamento-en-venta-de-3-dormitorios-con-garage-en-malvin-montevideo"
+                }
+            ]
+        },
+        {
+            "nombre": "Vi\u00f1edos de la Tahona",
+            "propiedades": [
+                {
+                    "precio": "U$S 600.000",
+                    "tamano": "1165 m2",
+                    "habitaciones": "3",
+                    "link": "https://casasymas.com.uy/propiedad/103154-vinedos"
+                }
+            ]
+        },
+        {
+            "nombre": "La Tahona",
+            "propiedades": [
+                {
+                    "precio": "U$S 890.000",
+                    "tamano": "1013 m2",
+                    "habitaciones": "3",
+                    "link": "https://casasymas.com.uy/propiedad/202802-casa-en-venta-de-3-dormitorios-en-la-tahona-canelones"
+                }
+            ]
+        }
+    ]
+}
